@@ -1,7 +1,9 @@
 # ASCENT — in-game screenshots
 
 A mountaineering simulator in Unreal Engine 5: real mountains at 1:1 scale from satellite elevation data — Mont Blanc, Gran Paradiso and the Zugspitze.
-Work in progress. All shots are captured in the game itself (December 2026).
+**These are early prototype shots** (December 2026), captured in the game itself. Everything is still in development:
+the look, the lighting and the climber will keep improving, and these three peaks are only a small part of the mountains
+that will be in the game.
 
 ![Collage](ASCENT_collage.jpg)
 

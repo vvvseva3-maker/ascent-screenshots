@@ -1,70 +1,70 @@
-# ASCENT — кадры из игры
+# ASCENT — in-game screenshots
 
-Симулятор альпинизма на Unreal Engine 5: настоящие горы 1:1 по спутниковым данным — Монблан, Гран-Парадизо, Цугшпитце.
-Рабочая версия, кадры сняты в самой игре (декабрь 2026).
+A mountaineering simulator in Unreal Engine 5: real mountains at 1:1 scale from satellite elevation data — Mont Blanc, Gran Paradiso and the Zugspitze.
+Work in progress. All shots are captured in the game itself (December 2026).
 
-![Коллаж](ASCENT_collage.jpg)
+![Collage](ASCENT_collage.jpg)
 
-### Монблан: рассвет над морем облаков
-![Монблан: рассвет над морем облаков](img/01_montblanc_sunrise_sea_of_clouds.jpg)
+### Mont Blanc: sunrise over a sea of clouds
+![Mont Blanc: sunrise over a sea of clouds](img/01_montblanc_sunrise_sea_of_clouds.jpg)
 
-### Монблан: вершина, 4808 м
-![Монблан: вершина, 4808 м](img/02_montblanc_summit.jpg)
+### Mont Blanc: the summit, 4808 m
+![Mont Blanc: the summit, 4808 m](img/02_montblanc_summit.jpg)
 
-### Монблан: гребень Гранд-Бос, сераки
-![Монблан: гребень Гранд-Бос, сераки](img/03_montblanc_grande_bosse.jpg)
+### Mont Blanc: the Grande Bosse ridge and its seracs
+![Mont Blanc: the Grande Bosse ridge and its seracs](img/03_montblanc_grande_bosse.jpg)
 
-### Монблан: хижина Гуте над Гран-Кулуаром
-![Монблан: хижина Гуте над Гран-Кулуаром](img/04_montblanc_gouter.jpg)
+### Mont Blanc: the Goûter hut above the Grand Couloir
+![Mont Blanc: the Goûter hut above the Grand Couloir](img/04_montblanc_gouter.jpg)
 
-### Монблан: хижина Тет-Русс и ледник
-![Монблан: хижина Тет-Русс и ледник](img/05_montblanc_tete_rousse.jpg)
+### Mont Blanc: the Tête Rousse hut and glacier
+![Mont Blanc: the Tête Rousse hut and glacier](img/05_montblanc_tete_rousse.jpg)
 
-### Монблан: Нид-д'Эгль, начало пути
-![Монблан: Нид-д'Эгль, начало пути](img/06_montblanc_nid_d_aigle.jpg)
+### Mont Blanc: Nid d'Aigle, where the climb begins
+![Mont Blanc: Nid d'Aigle, where the climb begins](img/06_montblanc_nid_d_aigle.jpg)
 
-### Монблан: скалы Турнетт под вершиной
-![Монблан: скалы Турнетт под вершиной](img/07_montblanc_tournette.jpg)
+### Mont Blanc: the Rocher de la Tournette below the summit
+![Mont Blanc: the Rocher de la Tournette below the summit](img/07_montblanc_tournette.jpg)
 
-### Монблан: золотой час
-![Монблан: золотой час](img/08_montblanc_golden_hour.jpg)
+### Mont Blanc: golden hour
+![Mont Blanc: golden hour](img/08_montblanc_golden_hour.jpg)
 
-### Монблан: перистые облака на заре
-![Монблан: перистые облака на заре](img/09_montblanc_cirrus_dawn.jpg)
+### Mont Blanc: cirrus at dawn
+![Mont Blanc: cirrus at dawn](img/09_montblanc_cirrus_dawn.jpg)
 
-### Монблан: закат
-![Монблан: закат](img/10_montblanc_sunset.jpg)
+### Mont Blanc: sunset
+![Mont Blanc: sunset](img/10_montblanc_sunset.jpg)
 
-### Монблан: ночь, хижина под звёздами
-![Монблан: ночь, хижина под звёздами](img/11_montblanc_night_hut.jpg)
+### Mont Blanc: night, a hut under the stars
+![Mont Blanc: night, a hut under the stars](img/11_montblanc_night_hut.jpg)
 
-### Гран-Парадизо: рассвет, туман в долинах
-![Гран-Парадизо: рассвет, туман в долинах](img/12_granparadiso_sunrise_sea_of_clouds.jpg)
+### Gran Paradiso: sunrise, fog in the valleys
+![Gran Paradiso: sunrise, fog in the valleys](img/12_granparadiso_sunrise_sea_of_clouds.jpg)
 
-### Гран-Парадизо: вершинный гребень
-![Гран-Парадизо: вершинный гребень](img/13_granparadiso_summit_ridge.jpg)
+### Gran Paradiso: the summit ridge
+![Gran Paradiso: the summit ridge](img/13_granparadiso_summit_ridge.jpg)
 
-### Гран-Парадизо: закат на гребне
-![Гран-Парадизо: закат на гребне](img/14_granparadiso_sunset.jpg)
+### Gran Paradiso: sunset on the ridge
+![Gran Paradiso: sunset on the ridge](img/14_granparadiso_sunset.jpg)
 
-### Гран-Парадизо: первые лучи по Альпам
-![Гран-Парадизо: первые лучи по Альпам](img/15_granparadiso_first_light.jpg)
+### Gran Paradiso: first light across the Alps
+![Gran Paradiso: first light across the Alps](img/15_granparadiso_first_light.jpg)
 
-### Гран-Парадизо: Мадонна на вершине
-![Гран-Парадизо: Мадонна на вершине](img/16_granparadiso_madonna.jpg)
+### Gran Paradiso: the Madonna on the summit
+![Gran Paradiso: the Madonna on the summit](img/16_granparadiso_madonna.jpg)
 
-### Гран-Парадизо: ледник и сераки
-![Гран-Парадизо: ледник и сераки](img/17_granparadiso_glacier.jpg)
+### Gran Paradiso: glacier and seracs
+![Gran Paradiso: glacier and seracs](img/17_granparadiso_glacier.jpg)
 
-### Цугшпитце: крест на вершине на заре
-![Цугшпитце: крест на вершине на заре](img/18_zugspitze_cross_dawn.jpg)
+### Zugspitze: the summit cross at dawn
+![Zugspitze: the summit cross at dawn](img/18_zugspitze_cross_dawn.jpg)
 
-### Цугшпитце: закат над вершинной станцией
-![Цугшпитце: закат над вершинной станцией](img/19_zugspitze_sunset.jpg)
+### Zugspitze: sunset over the summit station
+![Zugspitze: sunset over the summit station](img/19_zugspitze_sunset.jpg)
 
-### Цугшпитце: золотой крест
-![Цугшпитце: золотой крест](img/20_zugspitze_cross.jpg)
+### Zugspitze: the golden cross
+![Zugspitze: the golden cross](img/20_zugspitze_cross.jpg)
 
-### Цугшпитце: альпийский луг
-![Цугшпитце: альпийский луг](img/21_zugspitze_meadow.jpg)
+### Zugspitze: an alpine meadow
+![Zugspitze: an alpine meadow](img/21_zugspitze_meadow.jpg)
 
